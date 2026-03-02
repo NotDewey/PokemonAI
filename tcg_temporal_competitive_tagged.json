@@ -1,0 +1,4964 @@
+[
+  {
+    "name": "Scyther",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 90,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 60,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Pineco",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 70,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 50,
+    "min_energy_cost": 3,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Seedot",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 60,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 20,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Nuzleaf",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 90,
+    "evolvesFrom": "Seedot",
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 30,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Shiftry",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Stage 2"
+    ],
+    "hp": 150,
+    "evolvesFrom": "Nuzleaf",
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 140,
+    "min_energy_cost": 1,
+    "role": "Setup Attacker"
+  },
+  {
+    "name": "Shroomish",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 60,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 20,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Breloom",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 120,
+    "evolvesFrom": "Shroomish",
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 120,
+    "min_energy_cost": 1,
+    "role": "Tempo Attacker"
+  },
+  {
+    "name": "Roselia",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 60,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 10,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Roserade",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 130,
+    "evolvesFrom": "Roselia",
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 70,
+    "min_energy_cost": 2,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Turtwig",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 80,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 30,
+    "min_energy_cost": 3,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Grotle",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 120,
+    "evolvesFrom": "Turtwig",
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 50,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Torterra ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Stage 2",
+      "ex"
+    ],
+    "hp": 340,
+    "evolvesFrom": "Grotle",
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex"
+    ],
+    "max_damage": 150,
+    "min_energy_cost": 1,
+    "role": "Setup Attacker"
+  },
+  {
+    "name": "Shaymin",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 70,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 50,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Cottonee",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 60,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 10,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Whimsicott",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 100,
+    "evolvesFrom": "Cottonee",
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 40,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Deerling",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 70,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 40,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Sawsbuck",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 130,
+    "evolvesFrom": "Deerling",
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 110,
+    "min_energy_cost": 3,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Grubbin",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 70,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 10,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Dhelmise",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 130,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 80,
+    "min_energy_cost": 2,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Bramblin",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 50,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 30,
+    "min_energy_cost": 2,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Brambleghast",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 100,
+    "evolvesFrom": "Bramblin",
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 80,
+    "min_energy_cost": 3,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Scovillain ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Stage 1",
+      "ex"
+    ],
+    "hp": 260,
+    "evolvesFrom": "Capsakid",
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex"
+    ],
+    "max_damage": 140,
+    "min_energy_cost": 1,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Rellor",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 50,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 30,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Rabsca",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 70,
+    "evolvesFrom": "Rellor",
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 10,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Iron Leaves ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Basic",
+      "ex",
+      "Future"
+    ],
+    "hp": 220,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex",
+      "future"
+    ],
+    "max_damage": 180,
+    "min_energy_cost": 3,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Ponyta",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fire"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 70,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 20,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Rapidash",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fire"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 110,
+    "evolvesFrom": "Ponyta",
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 120,
+    "min_energy_cost": 1,
+    "role": "Tempo Attacker"
+  },
+  {
+    "name": "Slugma",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fire"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 80,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 10,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Magcargo",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fire"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 120,
+    "evolvesFrom": "Slugma",
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 100,
+    "min_energy_cost": 3,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Victini",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fire"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 80,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 30,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Heatmor",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fire"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 110,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 130,
+    "min_energy_cost": 1,
+    "role": "Tempo Attacker"
+  },
+  {
+    "name": "Litten",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fire"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 70,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 10,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Torracat",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fire"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 100,
+    "evolvesFrom": "Litten",
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 80,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Incineroar ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fire"
+    ],
+    "stage": [
+      "Stage 2",
+      "ex"
+    ],
+    "hp": 320,
+    "evolvesFrom": "Torracat",
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex"
+    ],
+    "max_damage": 240,
+    "min_energy_cost": 5,
+    "role": "Setup Attacker"
+  },
+  {
+    "name": "Turtonator",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fire"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 120,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 100,
+    "min_energy_cost": 2,
+    "role": "Tempo Attacker"
+  },
+  {
+    "name": "Sizzlipede",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fire"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 80,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 30,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Centiskorch",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fire"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 140,
+    "evolvesFrom": "Sizzlipede",
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 180,
+    "min_energy_cost": 1,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Gouging Fire ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fire"
+    ],
+    "stage": [
+      "Basic",
+      "ex",
+      "Ancient"
+    ],
+    "hp": 230,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex",
+      "ancient"
+    ],
+    "max_damage": 260,
+    "min_energy_cost": 2,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Totodile",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Water"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 70,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 10,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Croconaw",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Water"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 90,
+    "evolvesFrom": "Totodile",
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 30,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Feraligatr",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Water"
+    ],
+    "stage": [
+      "Stage 2"
+    ],
+    "hp": 180,
+    "evolvesFrom": "Croconaw",
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 160,
+    "min_energy_cost": 2,
+    "role": "Setup Attacker"
+  },
+  {
+    "name": "Carvanha",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Water"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 50,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 30,
+    "min_energy_cost": 2,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Sharpedo",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Water"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 120,
+    "evolvesFrom": "Carvanha",
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 100,
+    "min_energy_cost": 2,
+    "role": "Tempo Attacker"
+  },
+  {
+    "name": "Keldeo",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Water"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 110,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 110,
+    "min_energy_cost": 1,
+    "role": "Tempo Attacker"
+  },
+  {
+    "name": "Snom",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Water"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 50,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 10,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Frosmoth",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Water"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 110,
+    "evolvesFrom": "Snom",
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 100,
+    "min_energy_cost": 2,
+    "role": "Tempo Attacker"
+  },
+  {
+    "name": "Wiglett",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Water"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 60,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 40,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Finizen",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Water"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 80,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 50,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Palafin",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Water"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 150,
+    "evolvesFrom": "Finizen",
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 130,
+    "min_energy_cost": 1,
+    "role": "Tempo Attacker"
+  },
+  {
+    "name": "Walking Wake ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Water"
+    ],
+    "stage": [
+      "Basic",
+      "ex",
+      "Ancient"
+    ],
+    "hp": 220,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex",
+      "ancient"
+    ],
+    "max_damage": 120,
+    "min_energy_cost": 3,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Pikachu",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Lightning"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 70,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 0,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Raichu",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Lightning"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 130,
+    "evolvesFrom": "Pikachu",
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 120,
+    "min_energy_cost": 2,
+    "role": "Tempo Attacker"
+  },
+  {
+    "name": "Electabuzz",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Lightning"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 90,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 50,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Electivire",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Lightning"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 140,
+    "evolvesFrom": "Electabuzz",
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 140,
+    "min_energy_cost": 2,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Charjabug",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Lightning"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 100,
+    "evolvesFrom": "Grubbin",
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 60,
+    "min_energy_cost": 2,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Vikavolt",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Lightning"
+    ],
+    "stage": [
+      "Stage 2"
+    ],
+    "hp": 160,
+    "evolvesFrom": "Charjabug",
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 120,
+    "min_energy_cost": 1,
+    "role": "Setup Attacker"
+  },
+  {
+    "name": "Zeraora",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Lightning"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 120,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 120,
+    "min_energy_cost": 1,
+    "role": "Tempo Attacker"
+  },
+  {
+    "name": "Yamper",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Lightning"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 70,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 20,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Boltund",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Lightning"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 120,
+    "evolvesFrom": "Yamper",
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 50,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Wugtrio ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Lightning"
+    ],
+    "stage": [
+      "Stage 1",
+      "Tera",
+      "ex"
+    ],
+    "hp": 250,
+    "evolvesFrom": "Wiglett",
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex"
+    ],
+    "max_damage": 120,
+    "min_energy_cost": 1,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Iron Hands",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Lightning"
+    ],
+    "stage": [
+      "Basic",
+      "Future"
+    ],
+    "hp": 140,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "future"
+    ],
+    "max_damage": 80,
+    "min_energy_cost": 2,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Iron Thorns",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Lightning"
+    ],
+    "stage": [
+      "Basic",
+      "Future"
+    ],
+    "hp": 140,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "future"
+    ],
+    "max_damage": 140,
+    "min_energy_cost": 2,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Mr. Mime",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Psychic"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 90,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 20,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Marill",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Psychic"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 70,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 40,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Azumarill",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Psychic"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 130,
+    "evolvesFrom": "Marill",
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 140,
+    "min_energy_cost": 1,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Girafarig",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Psychic"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 90,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 20,
+    "min_energy_cost": 2,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Latias",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Psychic"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 110,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 60,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Bronzor",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Psychic"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 80,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 10,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Bronzong",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Psychic"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 110,
+    "evolvesFrom": "Bronzor",
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 100,
+    "min_energy_cost": 1,
+    "role": "Tempo Attacker"
+  },
+  {
+    "name": "Solosis",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Psychic"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 40,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 30,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Duosion",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Psychic"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 80,
+    "evolvesFrom": "Solosis",
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 30,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Reuniclus",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Psychic"
+    ],
+    "stage": [
+      "Stage 2"
+    ],
+    "hp": 120,
+    "evolvesFrom": "Duosion",
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 100,
+    "min_energy_cost": 1,
+    "role": "Tempo Attacker"
+  },
+  {
+    "name": "Elgyem",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Psychic"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 60,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 0,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Beheeyem",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Psychic"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 100,
+    "evolvesFrom": "Elgyem",
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 20,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Cutiefly",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Psychic"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 30,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 10,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Ribombee",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Psychic"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 70,
+    "evolvesFrom": "Cutiefly",
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 30,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Scream Tail",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Psychic"
+    ],
+    "stage": [
+      "Basic",
+      "Ancient"
+    ],
+    "hp": 90,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ancient"
+    ],
+    "max_damage": 40,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Flutter Mane",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Psychic"
+    ],
+    "stage": [
+      "Basic",
+      "Ancient"
+    ],
+    "hp": 90,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ancient"
+    ],
+    "max_damage": 90,
+    "min_energy_cost": 3,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Iron Valiant",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Psychic"
+    ],
+    "stage": [
+      "Basic",
+      "Future"
+    ],
+    "hp": 130,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "future"
+    ],
+    "max_damage": 120,
+    "min_energy_cost": 1,
+    "role": "Tempo Attacker"
+  },
+  {
+    "name": "Iron Valiant",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Psychic"
+    ],
+    "stage": [
+      "Basic",
+      "Future"
+    ],
+    "hp": 130,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "future"
+    ],
+    "max_damage": 100,
+    "min_energy_cost": 1,
+    "role": "Tempo Attacker"
+  },
+  {
+    "name": "Iron Crown ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Psychic"
+    ],
+    "stage": [
+      "Basic",
+      "ex",
+      "Future"
+    ],
+    "hp": 220,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex",
+      "future"
+    ],
+    "max_damage": 0,
+    "min_energy_cost": 3,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Meditite",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fighting"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 70,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 30,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Medicham",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fighting"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 120,
+    "evolvesFrom": "Meditite",
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 110,
+    "min_energy_cost": 1,
+    "role": "Tempo Attacker"
+  },
+  {
+    "name": "Relicanth",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fighting"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 100,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 30,
+    "min_energy_cost": 2,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Drilbur",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fighting"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 70,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 20,
+    "min_energy_cost": 2,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Excadrill",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fighting"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 130,
+    "evolvesFrom": "Drilbur",
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex"
+    ],
+    "max_damage": 180,
+    "min_energy_cost": 1,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Golett",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fighting"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 90,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 40,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Golurk",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fighting"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 160,
+    "evolvesFrom": "Golett",
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 120,
+    "min_energy_cost": 1,
+    "role": "Tempo Attacker"
+  },
+  {
+    "name": "Rockruff",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fighting"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 70,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 10,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Lycanroc",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fighting"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 120,
+    "evolvesFrom": "Rockruff",
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 50,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Mudbray",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fighting"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 80,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 50,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Mudsdale",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fighting"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 150,
+    "evolvesFrom": "Mudbray",
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 140,
+    "min_energy_cost": 1,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Rolycoly",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fighting"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 80,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 30,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Carkol",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fighting"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 110,
+    "evolvesFrom": "Rolycoly",
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 80,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Coalossal",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fighting"
+    ],
+    "stage": [
+      "Stage 2"
+    ],
+    "hp": 180,
+    "evolvesFrom": "Carkol",
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 150,
+    "min_energy_cost": 1,
+    "role": "Setup Attacker"
+  },
+  {
+    "name": "Great Tusk",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fighting"
+    ],
+    "stage": [
+      "Basic",
+      "Ancient"
+    ],
+    "hp": 140,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ancient"
+    ],
+    "max_damage": 80,
+    "min_energy_cost": 2,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Great Tusk",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fighting"
+    ],
+    "stage": [
+      "Basic",
+      "Ancient"
+    ],
+    "hp": 140,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ancient"
+    ],
+    "max_damage": 160,
+    "min_energy_cost": 2,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Sandy Shocks",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fighting"
+    ],
+    "stage": [
+      "Basic",
+      "Ancient"
+    ],
+    "hp": 120,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ancient"
+    ],
+    "max_damage": 60,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Iron Boulder ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fighting"
+    ],
+    "stage": [
+      "Basic",
+      "ex",
+      "Future"
+    ],
+    "hp": 240,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex",
+      "future"
+    ],
+    "max_damage": 200,
+    "min_energy_cost": 2,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Ekans",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Darkness"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 60,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 30,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Arbok",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Darkness"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 130,
+    "evolvesFrom": "Ekans",
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 70,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Gastly",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Darkness"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 60,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 30,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Haunter",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Darkness"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 90,
+    "evolvesFrom": "Gastly",
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 30,
+    "min_energy_cost": 2,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Gengar ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Darkness"
+    ],
+    "stage": [
+      "Stage 2",
+      "ex"
+    ],
+    "hp": 310,
+    "evolvesFrom": "Haunter",
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex"
+    ],
+    "max_damage": 160,
+    "min_energy_cost": 2,
+    "role": "Setup Attacker"
+  },
+  {
+    "name": "Poochyena",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Darkness"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 70,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 30,
+    "min_energy_cost": 2,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Mightyena",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Darkness"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 120,
+    "evolvesFrom": "Poochyena",
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 130,
+    "min_energy_cost": 2,
+    "role": "Tempo Attacker"
+  },
+  {
+    "name": "Sableye",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Darkness"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 70,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 20,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Farigiraf ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Darkness"
+    ],
+    "stage": [
+      "Stage 1",
+      "Tera",
+      "ex"
+    ],
+    "hp": 260,
+    "evolvesFrom": "Girafarig",
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex"
+    ],
+    "max_damage": 160,
+    "min_energy_cost": 3,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Roaring Moon",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Darkness"
+    ],
+    "stage": [
+      "Basic",
+      "Ancient"
+    ],
+    "hp": 140,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ancient"
+    ],
+    "max_damage": 120,
+    "min_energy_cost": 2,
+    "role": "Tempo Attacker"
+  },
+  {
+    "name": "Forretress",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Metal"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 130,
+    "evolvesFrom": "Pineco",
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 130,
+    "min_energy_cost": 1,
+    "role": "Tempo Attacker"
+  },
+  {
+    "name": "Scizor ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Metal"
+    ],
+    "stage": [
+      "Stage 1",
+      "ex"
+    ],
+    "hp": 270,
+    "evolvesFrom": "Scyther",
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex"
+    ],
+    "max_damage": 120,
+    "min_energy_cost": 2,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Mawile",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Metal"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 90,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 100,
+    "min_energy_cost": 2,
+    "role": "Tempo Attacker"
+  },
+  {
+    "name": "Beldum",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Metal"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 70,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 50,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Metang",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Metal"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 100,
+    "evolvesFrom": "Beldum",
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 60,
+    "min_energy_cost": 3,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Metagross",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Metal"
+    ],
+    "stage": [
+      "Stage 2"
+    ],
+    "hp": 180,
+    "evolvesFrom": "Metang",
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 200,
+    "min_energy_cost": 1,
+    "role": "Setup Attacker"
+  },
+  {
+    "name": "Meltan",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Metal"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 80,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 50,
+    "min_energy_cost": 2,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Melmetal",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Metal"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 160,
+    "evolvesFrom": "Meltan",
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 230,
+    "min_energy_cost": 3,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Iron Treads",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Metal"
+    ],
+    "stage": [
+      "Basic",
+      "Future"
+    ],
+    "hp": 130,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "future"
+    ],
+    "max_damage": 60,
+    "min_energy_cost": 2,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Koraidon",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Dragon"
+    ],
+    "stage": [
+      "Basic",
+      "Ancient"
+    ],
+    "hp": 140,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [
+      "ancient"
+    ],
+    "max_damage": 130,
+    "min_energy_cost": 2,
+    "role": "Tempo Attacker"
+  },
+  {
+    "name": "Koraidon ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Dragon"
+    ],
+    "stage": [
+      "Basic",
+      "ex",
+      "Ancient"
+    ],
+    "hp": 230,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [
+      "ex",
+      "ancient"
+    ],
+    "max_damage": 280,
+    "min_energy_cost": 2,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Miraidon",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Dragon"
+    ],
+    "stage": [
+      "Basic",
+      "Future"
+    ],
+    "hp": 110,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [
+      "future"
+    ],
+    "max_damage": 160,
+    "min_energy_cost": 1,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Miraidon ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Dragon"
+    ],
+    "stage": [
+      "Basic",
+      "ex",
+      "Future"
+    ],
+    "hp": 220,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [
+      "ex",
+      "future"
+    ],
+    "max_damage": 220,
+    "min_energy_cost": 2,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Raging Bolt ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Dragon"
+    ],
+    "stage": [
+      "Basic",
+      "ex",
+      "Ancient"
+    ],
+    "hp": 240,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [
+      "ex",
+      "ancient"
+    ],
+    "max_damage": 70,
+    "min_energy_cost": 1,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Lickitung",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Colorless"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 100,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 50,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Lickilicky",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Colorless"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 150,
+    "evolvesFrom": "Lickitung",
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 70,
+    "min_energy_cost": 2,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Hoothoot",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Colorless"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 70,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 20,
+    "min_energy_cost": 2,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Noctowl",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Colorless"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 110,
+    "evolvesFrom": "Hoothoot",
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 70,
+    "min_energy_cost": 2,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Dunsparce",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Colorless"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 60,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 30,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Dudunsparce",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Colorless"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 140,
+    "evolvesFrom": "Dunsparce",
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 90,
+    "min_energy_cost": 3,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Skitty",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Colorless"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 60,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 20,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Delcatty",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Colorless"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 110,
+    "evolvesFrom": "Skitty",
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 110,
+    "min_energy_cost": 1,
+    "role": "Tempo Attacker"
+  },
+  {
+    "name": "Chatot",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Colorless"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 70,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 20,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Pidove",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Colorless"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 50,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 10,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Tranquill",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Colorless"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 80,
+    "evolvesFrom": "Pidove",
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 70,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Unfezant",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Colorless"
+    ],
+    "stage": [
+      "Stage 2"
+    ],
+    "hp": 150,
+    "evolvesFrom": "Tranquill",
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 180,
+    "min_energy_cost": 2,
+    "role": "Setup Attacker"
+  },
+  {
+    "name": "Minccino",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Colorless"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 70,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 10,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Cinccino",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Colorless"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 110,
+    "evolvesFrom": "Minccino",
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 70,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Drampa",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Colorless"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 120,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 100,
+    "min_energy_cost": 1,
+    "role": "Tempo Attacker"
+  },
+  {
+    "name": "Iron Jugulis",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Colorless"
+    ],
+    "stage": [
+      "Basic",
+      "Future"
+    ],
+    "hp": 130,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "future"
+    ],
+    "max_damage": 110,
+    "min_energy_cost": 3,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Ancient Booster Energy Capsule",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Pok\u00e9mon Tool",
+      "Ancient"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [
+      "ancient"
+    ],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Awakening Drum",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Item",
+      "Ancient",
+      "ACE SPEC"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [
+      "ancient"
+    ],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Bianca's Devotion",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Supporter"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Boxed Order",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Item"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Buddy-Buddy Poffin",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Item"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Ciphermaniac's Codebreaking",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Supporter",
+      "Future"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [
+      "future"
+    ],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Eri",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Supporter"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Explorer's Guidance",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Supporter",
+      "Ancient"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [
+      "ex",
+      "ancient"
+    ],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Full Metal Lab",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Stadium"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Future Booster Energy Capsule",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Pok\u00e9mon Tool",
+      "Future"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [
+      "future"
+    ],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Hand Trimmer",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Item"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Heavy Baton",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Pok\u00e9mon Tool"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Hero's Cape",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Pok\u00e9mon Tool",
+      "ACE SPEC"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Master Ball",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Item",
+      "ACE SPEC"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Maximum Belt",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Pok\u00e9mon Tool",
+      "ACE SPEC"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Morty's Conviction",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Supporter"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Perilous Jungle",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Stadium"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Prime Catcher",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Item",
+      "ACE SPEC"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Reboot Pod",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Item",
+      "Future",
+      "ACE SPEC"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [
+      "future"
+    ],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Rescue Board",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Pok\u00e9mon Tool"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Salvatore",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Supporter"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Mist Energy",
+    "supertype": "Energy",
+    "types": [],
+    "stage": [
+      "Special"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Neo Upper Energy",
+    "supertype": "Energy",
+    "types": [],
+    "stage": [
+      "Special",
+      "ACE SPEC"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Shiftry",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Stage 2"
+    ],
+    "hp": 150,
+    "evolvesFrom": "Nuzleaf",
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 140,
+    "min_energy_cost": 1,
+    "role": "Setup Attacker"
+  },
+  {
+    "name": "Grotle",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 120,
+    "evolvesFrom": "Turtwig",
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 50,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Deerling",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 70,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 40,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Sawsbuck",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 130,
+    "evolvesFrom": "Deerling",
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 110,
+    "min_energy_cost": 3,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Litten",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fire"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 70,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 10,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Snom",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Water"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 50,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 10,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Charjabug",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Lightning"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 100,
+    "evolvesFrom": "Grubbin",
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 60,
+    "min_energy_cost": 2,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Bronzor",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Psychic"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 80,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 10,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Reuniclus",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Psychic"
+    ],
+    "stage": [
+      "Stage 2"
+    ],
+    "hp": 120,
+    "evolvesFrom": "Duosion",
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 100,
+    "min_energy_cost": 1,
+    "role": "Tempo Attacker"
+  },
+  {
+    "name": "Cutiefly",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Psychic"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 30,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 10,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Relicanth",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fighting"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 100,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 30,
+    "min_energy_cost": 2,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Excadrill",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fighting"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 130,
+    "evolvesFrom": "Drilbur",
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex"
+    ],
+    "max_damage": 180,
+    "min_energy_cost": 1,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Mudsdale",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fighting"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 150,
+    "evolvesFrom": "Mudbray",
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 140,
+    "min_energy_cost": 1,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Arbok",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Darkness"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 130,
+    "evolvesFrom": "Ekans",
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 70,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Gastly",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Darkness"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 60,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 30,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Metagross",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Metal"
+    ],
+    "stage": [
+      "Stage 2"
+    ],
+    "hp": 180,
+    "evolvesFrom": "Metang",
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 200,
+    "min_energy_cost": 1,
+    "role": "Setup Attacker"
+  },
+  {
+    "name": "Meltan",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Metal"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 80,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 50,
+    "min_energy_cost": 2,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Lickitung",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Colorless"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 100,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 50,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Chatot",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Colorless"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 70,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 20,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Minccino",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Colorless"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 70,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 10,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Cinccino",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Colorless"
+    ],
+    "stage": [
+      "Stage 1"
+    ],
+    "hp": 110,
+    "evolvesFrom": "Minccino",
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 70,
+    "min_energy_cost": 1,
+    "role": "Support / Utility"
+  },
+  {
+    "name": "Drampa",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Colorless"
+    ],
+    "stage": [
+      "Basic"
+    ],
+    "hp": 120,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 100,
+    "min_energy_cost": 1,
+    "role": "Tempo Attacker"
+  },
+  {
+    "name": "Torterra ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Stage 2",
+      "ex"
+    ],
+    "hp": 340,
+    "evolvesFrom": "Grotle",
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex"
+    ],
+    "max_damage": 150,
+    "min_energy_cost": 1,
+    "role": "Setup Attacker"
+  },
+  {
+    "name": "Iron Leaves ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Basic",
+      "ex",
+      "Future"
+    ],
+    "hp": 220,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex",
+      "future"
+    ],
+    "max_damage": 180,
+    "min_energy_cost": 3,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Incineroar ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fire"
+    ],
+    "stage": [
+      "Stage 2",
+      "ex"
+    ],
+    "hp": 320,
+    "evolvesFrom": "Torracat",
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex"
+    ],
+    "max_damage": 240,
+    "min_energy_cost": 5,
+    "role": "Setup Attacker"
+  },
+  {
+    "name": "Gouging Fire ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fire"
+    ],
+    "stage": [
+      "Basic",
+      "ex",
+      "Ancient"
+    ],
+    "hp": 230,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex",
+      "ancient"
+    ],
+    "max_damage": 260,
+    "min_energy_cost": 2,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Walking Wake ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Water"
+    ],
+    "stage": [
+      "Basic",
+      "ex",
+      "Ancient"
+    ],
+    "hp": 220,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex",
+      "ancient"
+    ],
+    "max_damage": 120,
+    "min_energy_cost": 3,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Wugtrio ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Lightning"
+    ],
+    "stage": [
+      "Stage 1",
+      "Tera",
+      "ex"
+    ],
+    "hp": 250,
+    "evolvesFrom": "Wiglett",
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex"
+    ],
+    "max_damage": 120,
+    "min_energy_cost": 1,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Iron Crown ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Psychic"
+    ],
+    "stage": [
+      "Basic",
+      "ex",
+      "Future"
+    ],
+    "hp": 220,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex",
+      "future"
+    ],
+    "max_damage": 0,
+    "min_energy_cost": 3,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Iron Boulder ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fighting"
+    ],
+    "stage": [
+      "Basic",
+      "ex",
+      "Future"
+    ],
+    "hp": 240,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex",
+      "future"
+    ],
+    "max_damage": 200,
+    "min_energy_cost": 2,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Gengar ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Darkness"
+    ],
+    "stage": [
+      "Stage 2",
+      "ex"
+    ],
+    "hp": 310,
+    "evolvesFrom": "Haunter",
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex"
+    ],
+    "max_damage": 160,
+    "min_energy_cost": 2,
+    "role": "Setup Attacker"
+  },
+  {
+    "name": "Farigiraf ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Darkness"
+    ],
+    "stage": [
+      "Stage 1",
+      "Tera",
+      "ex"
+    ],
+    "hp": 260,
+    "evolvesFrom": "Girafarig",
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex"
+    ],
+    "max_damage": 160,
+    "min_energy_cost": 3,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Scizor ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Metal"
+    ],
+    "stage": [
+      "Stage 1",
+      "ex"
+    ],
+    "hp": 270,
+    "evolvesFrom": "Scyther",
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex"
+    ],
+    "max_damage": 120,
+    "min_energy_cost": 2,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Raging Bolt ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Dragon"
+    ],
+    "stage": [
+      "Basic",
+      "ex",
+      "Ancient"
+    ],
+    "hp": 240,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [
+      "ex",
+      "ancient"
+    ],
+    "max_damage": 70,
+    "min_energy_cost": 1,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Bianca's Devotion",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Supporter"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Ciphermaniac's Codebreaking",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Supporter",
+      "Future"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [
+      "future"
+    ],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Eri",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Supporter"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Explorer's Guidance",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Supporter",
+      "Ancient"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [
+      "ex",
+      "ancient"
+    ],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Morty's Conviction",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Supporter"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Salvatore",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Supporter"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Iron Leaves ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Basic",
+      "ex",
+      "Future"
+    ],
+    "hp": 220,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex",
+      "future"
+    ],
+    "max_damage": 180,
+    "min_energy_cost": 3,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Gouging Fire ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fire"
+    ],
+    "stage": [
+      "Basic",
+      "ex",
+      "Ancient"
+    ],
+    "hp": 230,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex",
+      "ancient"
+    ],
+    "max_damage": 260,
+    "min_energy_cost": 2,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Walking Wake ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Water"
+    ],
+    "stage": [
+      "Basic",
+      "ex",
+      "Ancient"
+    ],
+    "hp": 220,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex",
+      "ancient"
+    ],
+    "max_damage": 120,
+    "min_energy_cost": 3,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Iron Crown ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Psychic"
+    ],
+    "stage": [
+      "Basic",
+      "ex",
+      "Future"
+    ],
+    "hp": 220,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex",
+      "future"
+    ],
+    "max_damage": 0,
+    "min_energy_cost": 3,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Iron Boulder ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fighting"
+    ],
+    "stage": [
+      "Basic",
+      "ex",
+      "Future"
+    ],
+    "hp": 240,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex",
+      "future"
+    ],
+    "max_damage": 200,
+    "min_energy_cost": 2,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Raging Bolt ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Dragon"
+    ],
+    "stage": [
+      "Basic",
+      "ex",
+      "Ancient"
+    ],
+    "hp": 240,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [
+      "ex",
+      "ancient"
+    ],
+    "max_damage": 70,
+    "min_energy_cost": 1,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Bianca's Devotion",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Supporter"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Eri",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Supporter"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Morty's Conviction",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Supporter"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Salvatore",
+    "supertype": "Trainer",
+    "types": [],
+    "stage": [
+      "Supporter"
+    ],
+    "hp": 0,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [],
+    "max_damage": 0,
+    "min_energy_cost": 99
+  },
+  {
+    "name": "Iron Leaves ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Grass"
+    ],
+    "stage": [
+      "Basic",
+      "ex",
+      "Future"
+    ],
+    "hp": 220,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex",
+      "future"
+    ],
+    "max_damage": 180,
+    "min_energy_cost": 3,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Gouging Fire ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fire"
+    ],
+    "stage": [
+      "Basic",
+      "ex",
+      "Ancient"
+    ],
+    "hp": 230,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex",
+      "ancient"
+    ],
+    "max_damage": 260,
+    "min_energy_cost": 2,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Walking Wake ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Water"
+    ],
+    "stage": [
+      "Basic",
+      "ex",
+      "Ancient"
+    ],
+    "hp": 220,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex",
+      "ancient"
+    ],
+    "max_damage": 120,
+    "min_energy_cost": 3,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Iron Crown ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Psychic"
+    ],
+    "stage": [
+      "Basic",
+      "ex",
+      "Future"
+    ],
+    "hp": 220,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex",
+      "future"
+    ],
+    "max_damage": 0,
+    "min_energy_cost": 3,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Iron Boulder ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Fighting"
+    ],
+    "stage": [
+      "Basic",
+      "ex",
+      "Future"
+    ],
+    "hp": 240,
+    "evolvesFrom": null,
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "\u00d72"
+      }
+    ],
+    "attacks": [],
+    "tags": [
+      "ex",
+      "future"
+    ],
+    "max_damage": 200,
+    "min_energy_cost": 2,
+    "role": "Primary Attacker"
+  },
+  {
+    "name": "Raging Bolt ex",
+    "supertype": "Pok\u00e9mon",
+    "types": [
+      "Dragon"
+    ],
+    "stage": [
+      "Basic",
+      "ex",
+      "Ancient"
+    ],
+    "hp": 240,
+    "evolvesFrom": null,
+    "weaknesses": [],
+    "attacks": [],
+    "tags": [
+      "ex",
+      "ancient"
+    ],
+    "max_damage": 70,
+    "min_energy_cost": 1,
+    "role": "Primary Attacker"
+  }
+]
